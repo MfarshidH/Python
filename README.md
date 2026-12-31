@@ -14,6 +14,12 @@
 
 🎨 Project Previews & Source Code
 
+
+<img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(Python).png" width="190">
+
+<sub>Personal-Introduction</sub>
+
+
 <div align="center">
 
 ✨ Explore My Work!
