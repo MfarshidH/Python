@@ -14,15 +14,19 @@
 
 🎨 Project Previews & Source Code
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/MfarshidH/Project-Images/blob/main/Two-Lists-Comparison.png" width="190">
+      <sub>Two Lists Comparison</sub>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(Python).png" width="190">
+      <sub>Personal-Introduction</sub>
+    </td>
+  </tr>
+</table>
 
-<img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(Python).png" width="190">
-
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Personal-Introduction</sub>
-
-
-  <img src="https://github.com/MfarshidH/Project-Images/blob/main/Two-Lists-Comparison.png" width="190">
-
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Two Lists Comparison</sub>
 
 <div align="center">
 
