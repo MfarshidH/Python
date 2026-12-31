@@ -17,18 +17,17 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/MfarshidH/Project-Images/blob/main/Two-Lists-Comparison.png" width="190">  
-      <sub>
-        Two Lists Comparison</sub>
+      <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Two-Lists-Comparison.png" width="190">
+      <br>
+      <sub>Two Lists Comparison</sub>
     </td>
     <td align="center">
       <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(Python).png" width="135">
-      <sub>
-        Personal-Introduction</sub>
+      <br>
+      <sub>Personal-Introduction</sub>
     </td>
   </tr>
 </table>
-
 
 <div align="center">
 
