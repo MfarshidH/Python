@@ -21,7 +21,7 @@
       <sub>Two Lists Comparison</sub>
     </td>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(Python).png" width="190">
+      <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(Python).png" width="135">
       <sub>Personal-Introduction</sub>
     </td>
   </tr>
