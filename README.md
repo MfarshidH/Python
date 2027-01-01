@@ -31,6 +31,11 @@
       <br>
       <sub>Contact-Management</sub>
     </td>
+    <td align="center">
+      <img src="https://github.com/MfarshidH/Project-Images/blob/main/Calculator.png" width="190">
+      <br>
+      <sub>Calculator</sub>
+    </td>
   </tr>
 </table>
 
