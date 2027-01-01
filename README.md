@@ -31,7 +31,7 @@ https://github.com/MfarshidH/Project-Images/blob/main/Contact-Management.png
     <td align="center">
       <img src="https://github.com/MfarshidH/Project-Images/blob/main/Contact-Management.png" width="190">
       <br>
-      <sub>Two Lists Comparison</sub>
+      <sub>Contact-Management</sub>
     </td>
   </tr>
 </table>
