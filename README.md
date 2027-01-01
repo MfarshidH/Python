@@ -14,8 +14,6 @@
 
 🎨 Project Previews & Source Code
 
-
-https://github.com/MfarshidH/Project-Images/blob/main/Contact-Management.png
 <table>
   <tr>
     <td align="center">
